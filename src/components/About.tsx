@@ -1,28 +1,4 @@
-import { useState } from "react";
 import { motion } from "motion/react";
-import { KidAvatar } from "@/components/KidAvatar";
-
-/** Put a square photo at public/team/nancy.jpg — it shows up automatically. */
-const DEVELOPER_PHOTO = "/team/nancy.jpg";
-
-function DeveloperPhoto() {
-  const [failed, setFailed] = useState(false);
-  if (failed) {
-    return (
-      <div className="flex h-full w-full items-center justify-center bg-[linear-gradient(135deg,#0071e3,#af52de)] text-2xl font-semibold text-white">
-        N
-      </div>
-    );
-  }
-  return (
-    <img
-      src={DEVELOPER_PHOTO}
-      alt="Nancy, founder of Aivora"
-      onError={() => setFailed(true)}
-      className="h-full w-full object-cover"
-    />
-  );
-}
 
 const STATS = [
   { value: "2026", label: "Founded" },
@@ -106,80 +82,6 @@ export function About() {
                   </li>
                 ))}
               </ul>
-            </div>
-          </motion.div>
-        </div>
-
-        {/* Team */}
-        <div className="mt-14 grid gap-5 md:grid-cols-2">
-          <motion.div
-            initial={{ opacity: 0, y: 24 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true, margin: "-60px" }}
-            transition={{ duration: 0.55 }}
-            className="flex gap-5 rounded-2xl border border-border bg-card p-6 shadow-card"
-          >
-            <div className="h-16 w-16 shrink-0 overflow-hidden rounded-full ring-4 ring-secondary">
-              <DeveloperPhoto />
-            </div>
-            <div className="flex flex-1 flex-col">
-              <h3 className="text-base font-semibold tracking-tight">Nancy</h3>
-              <p className="mt-0.5 text-xs font-medium text-apple-blue">
-                Founder &amp; Lead Engineer
-              </p>
-              <p className="mt-3 text-[13px] leading-relaxed text-muted-foreground">
-                A software engineer who owns every Aivora product end to end —
-                product design, front-end, AI voice and conversation, backend,
-                and App Store release.
-              </p>
-              <div className="mt-auto flex flex-wrap gap-1.5 pt-3">
-                {["Product", "Engineering", "AI"].map((t) => (
-                  <span
-                    key={t}
-                    className="rounded-full bg-secondary px-2 py-0.5 text-[11px] text-muted-foreground"
-                  >
-                    {t}
-                  </span>
-                ))}
-              </div>
-            </div>
-          </motion.div>
-
-          <motion.div
-            initial={{ opacity: 0, y: 24 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true, margin: "-60px" }}
-            transition={{ duration: 0.55, delay: 0.1 }}
-            className="flex gap-5 rounded-2xl border border-border bg-card p-6 shadow-card"
-          >
-            <div className="flex shrink-0 -space-x-4">
-              <div className="h-16 w-16 overflow-hidden rounded-full ring-4 ring-card">
-                <KidAvatar bg="#ffe3b3" skin="#f3c9a4" hair="#3b2a20" hairStyle="spiky" accessory="star" className="h-full w-full" />
-              </div>
-              <div className="h-16 w-16 overflow-hidden rounded-full ring-4 ring-card">
-                <KidAvatar bg="#cfe8ff" skin="#f3c9a4" hair="#2a1d17" hairStyle="short" accessory="goggles" className="h-full w-full" />
-              </div>
-            </div>
-            <div className="flex flex-1 flex-col">
-              <h3 className="text-base font-semibold tracking-tight">Family Test Panel</h3>
-              <p className="mt-0.5 text-xs font-medium text-apple-blue">
-                Ages 6 &amp; 8 · Ideas &amp; user testing
-              </p>
-              <p className="mt-3 text-[13px] leading-relaxed text-muted-foreground">
-                Our youngest collaborators suggest the ideas, try every early
-                build, and give brutally honest feedback on what's fun, what's
-                confusing, and what's boring.
-              </p>
-              <div className="mt-auto flex flex-wrap gap-1.5 pt-3">
-                {["Ideas", "User testing", "Curiosity"].map((t) => (
-                  <span
-                    key={t}
-                    className="rounded-full bg-secondary px-2 py-0.5 text-[11px] text-muted-foreground"
-                  >
-                    {t}
-                  </span>
-                ))}
-              </div>
             </div>
           </motion.div>
         </div>
