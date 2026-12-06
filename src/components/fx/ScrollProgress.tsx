@@ -11,7 +11,7 @@ export function ScrollProgress() {
   return (
     <motion.div
       style={{ scaleX }}
-      className="fixed top-0 inset-x-0 z-[60] h-[2px] origin-left bg-[linear-gradient(90deg,#0071e3,#5e5ce6,#af52de)]"
+      className="fixed top-0 inset-x-0 z-[60] h-[2px] origin-left bg-[linear-gradient(90deg,#2563eb,#0891b2,#14b8a6)]"
     />
   );
 }

@@ -64,10 +64,10 @@
   .text-aurora {
     background: linear-gradient(
       110deg,
-      #0071e3 0%,
-      #5e5ce6 35%,
-      #af52de 65%,
-      #ff375f 100%
+      #2563eb 0%,
+      #0891b2 35%,
+      #14b8a6 65%,
+      #2563eb 100%
     );
     background-size: 200% auto;
     -webkit-background-clip: text;

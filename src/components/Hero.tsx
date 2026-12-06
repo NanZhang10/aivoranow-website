@@ -34,7 +34,7 @@ export function Hero() {
           className="h-full w-full rounded-full blur-3xl opacity-50"
           style={{
             background:
-              "radial-gradient(closest-side, rgba(94,92,230,0.18), rgba(0,113,227,0.10) 45%, transparent 70%)",
+              "radial-gradient(closest-side, rgba(20,184,166,0.16), rgba(37,99,235,0.10) 45%, transparent 70%)",
           }}
         />
       </motion.div>
