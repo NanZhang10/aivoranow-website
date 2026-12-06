@@ -45,7 +45,7 @@ const PRODUCTS: Product[] = [
     highlights: [
       "Set up and supervised by a parent, every call",
       "Santa is clearly an AI character — and says so if asked",
-      "Replies in whatever language your child speaks",
+      "Speaks 50+ languages — and replies in whichever one your child uses",
       "No recordings or transcripts are saved",
     ],
     ideaBy: "Our kids wondered: “What if Santa could actually call us?”",
