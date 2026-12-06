@@ -1,42 +1,42 @@
 import { motion } from "motion/react";
-import { Zap, ShieldCheck, Layers, Gauge, Code2, Compass } from "lucide-react";
+import { Lightbulb, PencilRuler, Code2, FlaskConical, ShieldCheck, Sparkles } from "lucide-react";
 
 const FEATURES = [
   {
-    icon: Zap,
-    title: "Ship in weeks, not quarters",
-    body: "We design for delivery. Tight scope, fast iteration, and AI-assisted engineering keep cycles short and outcomes visible.",
+    icon: Lightbulb,
+    title: "1. A kid makes a wish",
+    body: "It starts at the dinner table or in the bath: “Can Santa call me?” “What would Newton say about my slime?” We write every idea down — even the silly ones.",
   },
   {
-    icon: Layers,
-    title: "Model-agnostic by design",
-    body: "We pick the right model for the job — frontier, open-source, or fine-tuned — and abstract the choice so your product survives the next leap.",
-  },
-  {
-    icon: ShieldCheck,
-    title: "Enterprise-ready foundations",
-    body: "Auth, audit trails, evals, and guardrails are built in from day one. The AI that ships should be the AI that's safe to operate.",
-  },
-  {
-    icon: Gauge,
-    title: "Eval-driven quality",
-    body: "Every product line is backed by automated evals and regression suites — so model upgrades become opportunities, not outages.",
+    icon: PencilRuler,
+    title: "2. We sketch it together",
+    body: "Crayon drawings become screens. The kids pick the characters, colors and the fun parts; we turn them into real product designs.",
   },
   {
     icon: Code2,
-    title: "Engineered, not stitched",
-    body: "Real software, not no-code glue. Typed APIs, tested code, and observability so your AI features behave like the rest of your stack.",
+    title: "3. We build it",
+    body: "Real apps, built with modern AI and good engineering — voice, conversation, and experiences that feel a little like magic.",
   },
   {
-    icon: Compass,
-    title: "Partner, not vendor",
-    body: "Small team, direct line. You talk to the people building the product — every week, not every quarter.",
+    icon: FlaskConical,
+    title: "4. The kids test it",
+    body: "Our toughest reviewers press every button. If it's boring, confusing or too slow, they say so — and it goes back to the workbench.",
+  },
+  {
+    icon: ShieldCheck,
+    title: "Parents stay in charge",
+    body: "Grown-ups set things up and stay close. AI characters say they're AI, and we keep as little data about kids as possible.",
+  },
+  {
+    icon: Sparkles,
+    title: "Fun first, learning sneaks in",
+    body: "We aim for the giggle and the “whoa!” first. Curiosity, confidence and a little science tend to follow on their own.",
   },
 ] as const;
 
 export function Features() {
   return (
-    <section id="features" className="relative bg-background py-28 sm:py-36">
+    <section id="how" className="relative bg-background py-14 sm:py-[72px]">
       <div className="container">
         <motion.div
           initial={{ opacity: 0, y: 24 }}
@@ -45,15 +45,12 @@ export function Features() {
           transition={{ duration: 0.6 }}
           className="max-w-3xl"
         >
-          <p className="text-[13px] font-medium text-apple-blue">Capabilities</p>
+          <p className="text-[13px] font-medium text-apple-blue">How we build</p>
           <h2 className="mt-3 text-4xl sm:text-5xl md:text-6xl font-semibold tracking-tighter-2 leading-[1.05]">
-            How we work.
-            <br />
-            <span className="text-aurora">Why it sticks.</span>
+            From wish <span className="text-aurora">to app.</span>
           </h2>
           <p className="mt-5 text-lg text-muted-foreground max-w-xl">
-            Six commitments that shape every product we build and every
-            engagement we run.
+            How a kid's idea becomes something you can download.
           </p>
         </motion.div>
 

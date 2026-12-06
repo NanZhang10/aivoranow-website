@@ -51,17 +51,17 @@ export function Hero() {
             className="inline-flex items-center gap-2 rounded-full bg-secondary px-3.5 py-1 text-[12px] text-muted-foreground"
           >
             <span className="h-1.5 w-1.5 rounded-full bg-apple-blue" />
-            <span>Founded 2026 · AI software, built fast</span>
+            <span>Founded 2026 · Independent app studio</span>
           </motion.div>
 
           <h1 className="mt-7 text-[44px] sm:text-6xl md:text-[80px] font-semibold tracking-tighter-2 leading-[1.05] text-foreground">
             <AnimatedText
               as="div"
-              text="Intelligent software."
+              text="Kids dream it."
               delay={0.15}
             />
             <div className="mt-1">
-              <AnimatedGradientText text="Delivered now." delay={0.85} />
+              <AnimatedGradientText text="We build it." delay={0.85} />
             </div>
           </h1>
 
@@ -71,8 +71,7 @@ export function Hero() {
             transition={{ delay: 1.1, duration: 0.6 }}
             className="mx-auto mt-6 max-w-2xl text-lg sm:text-xl leading-snug text-muted-foreground"
           >
-            A small, passionate team designing and shipping AI applications
-            that give modern teams an unfair advantage.
+            An independent studio building safe, playful AI apps for kids and families — with parents in control and real kids testing every build.
           </motion.p>
 
           <motion.div
@@ -91,27 +90,12 @@ export function Hero() {
             </Magnetic>
             <Button variant="link" size="lg" asChild className="text-apple-blue">
               <a href="#contact">
-                Start a conversation
+                Share an idea
                 <ArrowRight className="h-4 w-4" />
               </a>
             </Button>
           </motion.div>
         </div>
-      </motion.div>
-
-      <motion.div
-        initial={{ opacity: 0 }}
-        animate={{ opacity: 1 }}
-        transition={{ delay: 1.6, duration: 0.6 }}
-        className="absolute bottom-10 left-1/2 -translate-x-1/2 z-10"
-      >
-        <motion.div
-          animate={{ y: [0, 6, 0] }}
-          transition={{ duration: 2.4, repeat: Infinity, ease: "easeInOut" }}
-          className="flex h-9 w-6 items-start justify-center rounded-full border border-foreground/15"
-        >
-          <span className="mt-1.5 h-1.5 w-1 rounded-full bg-foreground/40" />
-        </motion.div>
       </motion.div>
     </section>
   );

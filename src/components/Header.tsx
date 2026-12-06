@@ -7,12 +7,11 @@ import {
   useTransform,
 } from "motion/react";
 import { Menu, X } from "lucide-react";
-import { Button } from "@/components/ui/button";
 import { Logo } from "@/components/Logo";
 
 const NAV = [
   { href: "#products", label: "Products" },
-  { href: "#features", label: "Capabilities" },
+  { href: "#how", label: "How we build" },
   { href: "#about", label: "About" },
   { href: "#contact", label: "Contact" },
 ];
@@ -64,11 +63,6 @@ export function Header() {
           ))}
         </nav>
 
-        <div className="hidden md:block">
-          <Button variant="aurora" size="sm" asChild>
-            <a href="#contact">Get in touch</a>
-          </Button>
-        </div>
 
         <button
           className="md:hidden p-2 text-foreground"
@@ -115,18 +109,6 @@ export function Header() {
                   {item.label}
                 </motion.a>
               ))}
-              <motion.div
-                initial={{ opacity: 0, y: 4 }}
-                animate={{ opacity: 1, y: 0 }}
-                transition={{ delay: 0.05 + NAV.length * 0.04, duration: 0.25 }}
-                className="mt-2"
-              >
-                <Button variant="aurora" size="sm" asChild className="w-full">
-                  <a href="#contact" onClick={() => setOpen(false)}>
-                    Get in touch
-                  </a>
-                </Button>
-              </motion.div>
             </div>
           </motion.div>
         )}

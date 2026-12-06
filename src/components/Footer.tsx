@@ -9,7 +9,7 @@ export function Footer() {
         <div className="space-y-3">
           <Logo />
           <p className="text-[13px] text-muted-foreground max-w-sm">
-            AI software, built fast. © {year} Aivora LLC. All rights reserved.
+            Independent app studio. © {year} Aivora LLC. All rights reserved.
           </p>
         </div>
 
@@ -17,8 +17,8 @@ export function Footer() {
           <a href="#products" className="hover:text-foreground transition-colors">
             Products
           </a>
-          <a href="#features" className="hover:text-foreground transition-colors">
-            Capabilities
+          <a href="#how" className="hover:text-foreground transition-colors">
+            How we build
           </a>
           <a href="#about" className="hover:text-foreground transition-colors">
             About
