@@ -15,6 +15,7 @@ type Product = {
   statusNote: string;
   platform: "ios" | "web";
   link?: string;
+  platformNote?: string; // overrides the default platform line under the name
   icon: ReactNode;
   tagline: string;
   description: string;
@@ -29,9 +30,11 @@ const PRODUCTS: Product[] = [
   {
     id: "santa-call",
     name: "Santa Call",
-    status: "soon",
-    statusNote: "Coming soon to the App Store",
+    status: "live",
+    statusNote: "Now on the App Store",
     platform: "ios",
+    link: "https://apps.apple.com/us/app/santa-call-christmas-magic/id6837429830",
+    platformNote: "iPhone app · Free download · US & Canada",
     icon: (
       <img
         src="/products/santa-icon.png"
@@ -46,15 +49,16 @@ const PRODUCTS: Product[] = [
       "Set up and supervised by a parent, every call",
       "Santa is clearly an AI character — and says so if asked",
       "Speaks 50+ languages — and replies in whichever one your child uses",
+      "Free to download; call minutes never expire and carry over to next year",
       "No recordings or transcripts are saved",
     ],
     ideaBy: "Our kids wondered: “What if Santa could actually call us?”",
     accent: "bg-[#f6efe4]",
     shotKind: "phone",
     shots: [
-      { src: "/products/santa-home.jpg", alt: "Santa Call home screen with parent setup" },
-      { src: "/products/santa-incoming.jpg", alt: "Incoming call from Santa Claus" },
-      { src: "/products/santa-packages.jpg", alt: "Call minute packages" },
+      { src: "/products/santa-signin.jpg", alt: "Parent sign-in screen with guardian consent" },
+      { src: "/products/santa-setup.jpg", alt: "Parent setup: child's nickname, age range and conversation guidance" },
+      { src: "/products/santa-incoming-call.jpg", alt: "Incoming AI call from Santa Claus" },
     ],
   },
   {
@@ -99,7 +103,7 @@ function StatusBadge({ product }: { product: Product }) {
       }
     >
       {live ? <Check className="h-3.5 w-3.5" /> : <Clock className="h-3.5 w-3.5" />}
-      {live ? "Available now" : product.statusNote}
+      {product.statusNote}
     </span>
   );
 }
@@ -210,7 +214,7 @@ export function Products() {
             What's on <span className="text-aurora">the workbench.</span>
           </h2>
           <p className="mt-5 text-lg text-muted-foreground max-w-xl">
-            Every Aivora app starts as a real kid's wish, question, or “what if?” — then gets the full product treatment. Here's what we're making.
+            Every Aivora app starts as a real kid's wish, question, or “what if?” — then gets the full product treatment. Here's what's out now, and what's next.
           </p>
         </motion.div>
 
@@ -241,7 +245,8 @@ export function Products() {
                         {product.name}
                       </h3>
                       <p className="mt-0.5 text-sm text-muted-foreground">
-                        {product.platform === "ios" ? "iPhone app" : "Web app · iPad & iPhone later"}
+                        {product.platformNote ??
+                          (product.platform === "ios" ? "iPhone app" : "Web app · iPad & iPhone later")}
                       </p>
                     </div>
                   </div>
