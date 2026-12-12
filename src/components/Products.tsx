@@ -34,7 +34,7 @@ const PRODUCTS: Product[] = [
     statusNote: "Now on the App Store",
     platform: "ios",
     link: "https://apps.apple.com/us/app/santa-call-christmas-magic/id6837429830",
-    platformNote: "iPhone app · Free download · US & Canada",
+    platformNote: "iPhone app · Available in the US & Canada",
     icon: (
       <img
         src="/products/santa-icon.png"
