@@ -2,9 +2,9 @@ import { motion } from "motion/react";
 
 const STATS = [
   { value: "2026", label: "Founded" },
-  { value: "100%", label: "Parent-managed" },
-  { value: "2", label: "Apps in progress" },
-  { value: "∞", label: "Curiosity" },
+  { value: "0", label: "Recordings saved" },
+  { value: "50+", label: "Languages" },
+  { value: "100%", label: "Honest AI" },
 ] as const;
 
 const PROMISES = [
@@ -62,10 +62,10 @@ export function About() {
             <div className="grid grid-cols-2 gap-x-4 gap-y-6 sm:grid-cols-4">
               {STATS.map((s) => (
                 <div key={s.label}>
-                  <div className="text-3xl sm:text-4xl font-semibold tracking-tighter-2 text-aurora">
+                  <div className="inline-block bg-gradient-to-r from-[#2563eb] to-[#0891b2] bg-clip-text text-3xl sm:text-4xl font-semibold tracking-tighter-2 text-transparent">
                     {s.value}
                   </div>
-                  <div className="mt-2 whitespace-nowrap text-[11px] uppercase tracking-wide text-muted-foreground">
+                  <div className="mt-2 text-[11px] leading-snug uppercase tracking-wide text-muted-foreground">
                     {s.label}
                   </div>
                 </div>

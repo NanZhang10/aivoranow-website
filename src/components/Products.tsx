@@ -1,6 +1,6 @@
 import type { ReactNode } from "react";
 import { motion } from "motion/react";
-import { Apple, ArrowUpRight, Check, Clock, Globe } from "lucide-react";
+import { ArrowUpRight, Check, Clock } from "lucide-react";
 
 /**
  * Product list. To launch a product, set `status: "live"` and fill in
@@ -108,38 +108,21 @@ function StatusBadge({ product }: { product: Product }) {
 }
 
 function ProductCta({ product }: { product: Product }) {
-  const PlatformIcon = product.platform === "ios" ? Apple : Globe;
   const label =
     product.platform === "ios" ? "Download on the App Store" : "Open Legends Lab";
 
-  if (product.status === "live" && product.link) {
-    return (
-      <a
-        href={product.link}
-        target="_blank"
-        rel="noreferrer"
-        className="inline-flex items-center gap-2 rounded-full bg-foreground px-5 py-2.5 text-sm font-medium text-background transition-opacity hover:opacity-85"
-      >
-        <PlatformIcon className="h-4 w-4" />
-        {label}
-        <ArrowUpRight className="h-4 w-4" />
-      </a>
-    );
-  }
+  if (product.status !== "live" || !product.link) return null;
 
   return (
-    <div className="flex flex-wrap items-center gap-3">
-      <span className="inline-flex cursor-default items-center gap-2 rounded-full border border-border bg-card px-5 py-2.5 text-sm font-medium text-muted-foreground">
-        <PlatformIcon className="h-4 w-4" />
-        Coming soon
-      </span>
-      <a
-        href="#contact"
-        className="text-sm font-medium text-apple-blue hover:underline"
-      >
-        Tell me when it launches →
-      </a>
-    </div>
+    <a
+      href={product.link}
+      target="_blank"
+      rel="noreferrer"
+      className="inline-flex items-center gap-1.5 rounded-full bg-foreground px-4 py-2 text-[13px] font-medium text-background transition-opacity hover:opacity-85"
+    >
+      {label}
+      <ArrowUpRight className="h-3.5 w-3.5" />
+    </a>
   );
 }
 
@@ -251,7 +234,11 @@ export function Products() {
                   </div>
 
                   <div className="mt-5">
-                    <StatusBadge product={product} />
+                    {product.status === "live" ? (
+                      <ProductCta product={product} />
+                    ) : (
+                      <StatusBadge product={product} />
+                    )}
                   </div>
 
                   <p className="mt-6 text-xl font-medium tracking-tight text-foreground">
@@ -275,9 +262,6 @@ export function Products() {
                     {product.ideaBy}
                   </p>
 
-                  <div className="mt-8">
-                    <ProductCta product={product} />
-                  </div>
                 </div>
 
                 <div className={`${product.accent} h-full px-6 py-12 sm:px-10 sm:py-16 flex items-center`}>
