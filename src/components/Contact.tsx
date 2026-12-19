@@ -14,10 +14,10 @@ export function Contact() {
           transition={{ duration: 0.7 }}
         >
           <p className="text-[13px] font-medium text-apple-blue">Contact</p>
-          <h2 className="mt-3 text-4xl sm:text-5xl md:text-6xl font-semibold tracking-tighter-2 leading-[1.05]">
+          <h2 className="mt-3 text-4xl sm:text-5xl md:text-6xl font-title leading-[1.05]">
             Let's build
             <br />
-            <span className="text-aurora">something fun.</span>
+            something fun.
           </h2>
         </motion.div>
 

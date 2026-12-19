@@ -3,7 +3,6 @@ import { motion, useScroll, useTransform } from "motion/react";
 import { ArrowRight } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { AnimatedText } from "@/components/fx/AnimatedText";
-import { AnimatedGradientText } from "@/components/fx/AnimatedGradientText";
 import { Magnetic } from "@/components/fx/Magnetic";
 
 export function Hero() {
@@ -54,14 +53,14 @@ export function Hero() {
             <span>Founded 2026 · Independent app studio</span>
           </motion.div>
 
-          <h1 className="mt-7 text-[44px] sm:text-6xl md:text-[80px] font-semibold tracking-tighter-2 leading-[1.05] text-foreground">
+          <h1 className="mt-7 text-[44px] sm:text-6xl md:text-[80px] font-title leading-[1.05]">
             <AnimatedText
               as="div"
               text="Kids dream it."
               delay={0.15}
             />
             <div className="mt-1">
-              <AnimatedGradientText text="We build it." delay={0.85} />
+              <AnimatedText as="div" text="We build it." delay={0.85} />
             </div>
           </h1>
 

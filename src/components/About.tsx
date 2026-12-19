@@ -28,10 +28,10 @@ export function About() {
             className="lg:pr-14"
           >
             <p className="text-[13px] font-medium text-apple-blue">About Aivora</p>
-            <h2 className="mt-3 text-4xl sm:text-5xl md:text-6xl font-semibold tracking-tighter-2 leading-[1.05]">
+            <h2 className="mt-3 text-4xl sm:text-5xl md:text-6xl font-title leading-[1.05]">
               Small studio.
               <br />
-              <span className="text-aurora">Serious craft.</span>
+              Serious craft.
             </h2>
             <div className="mt-6 space-y-4 text-[17px] leading-relaxed text-muted-foreground">
               <p>

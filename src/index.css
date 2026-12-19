@@ -1,4 +1,5 @@
 @import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap");
+@import url("https://api.fontshare.com/v2/css?f[]=chillax@500,600&display=swap");
 
 @tailwind base;
 @tailwind components;
@@ -94,5 +95,15 @@
 
   .tracking-tighter-2 {
     letter-spacing: -0.035em;
+  }
+}
+
+/* Wordmark and section titles: the Chillax face and ink colour from the Hum draft. */
+@layer components {
+  .font-title {
+    font-family: "Chillax", ui-rounded, ui-sans-serif, sans-serif;
+    font-weight: 600;
+    letter-spacing: -0.03em;
+    color: oklch(20% 0.014 255);
   }
 }

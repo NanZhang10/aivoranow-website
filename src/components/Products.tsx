@@ -192,8 +192,8 @@ export function Products() {
           className="max-w-3xl"
         >
           <p className="text-[13px] font-medium text-apple-blue">Products</p>
-          <h2 className="mt-3 text-4xl sm:text-5xl md:text-6xl font-semibold tracking-tighter-2 leading-[1.05]">
-            What's on <span className="text-aurora">the workbench.</span>
+          <h2 className="mt-3 text-4xl sm:text-5xl md:text-6xl font-title leading-[1.05]">
+            What's on the workbench.
           </h2>
           <p className="mt-5 text-lg text-muted-foreground max-w-xl">
             Every Aivora app starts as a real kid's wish, question, or “what if?” — then gets the full product treatment. Here's what's out now, and what's next.

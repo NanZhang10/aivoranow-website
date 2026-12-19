@@ -46,8 +46,8 @@ export function Features() {
           className="max-w-3xl"
         >
           <p className="text-[13px] font-medium text-apple-blue">How we build</p>
-          <h2 className="mt-3 text-4xl sm:text-5xl md:text-6xl font-semibold tracking-tighter-2 leading-[1.05]">
-            From wish <span className="text-aurora">to app.</span>
+          <h2 className="mt-3 text-4xl sm:text-5xl md:text-6xl font-title leading-[1.05]">
+            From wish to app.
           </h2>
           <p className="mt-5 text-lg text-muted-foreground max-w-xl">
             How a kid's idea becomes something you can download.
